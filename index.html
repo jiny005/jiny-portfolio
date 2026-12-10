@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111d2d">
+<meta name="description" content="Jiny C — Project Coordinator and Business Analyst open to Project Manager opportunities.">
+<title>Jiny C — Project Coordinator | Project Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#111d2d;--navy2:#1b2d43;--ink:#192638;--muted:#697789;--paper:#f6f7f8;--white:#fff;--line:#e5e9ee;--teal:#70c7b7;--gold:#d8b77c;--shadow:0 18px 55px rgba(17,29,45,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{height:76px;position:sticky;top:0;z-index:10;background:rgba(17,29,45,.97);backdrop-filter:blur(14px);color:white;border-bottom:1px solid rgba(255,255,255,.08)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font:800 20px Manrope,sans-serif;letter-spacing:-.8px}.brand span{color:var(--teal)}nav{display:flex;gap:27px;align-items:center;font-size:13px;color:#c5cfda}nav a:hover{color:var(--teal)}.nav-cta{border:1px solid rgba(112,199,183,.7);padding:9px 15px;border-radius:3px;color:#e5faf5}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:104px 0 94px}.hero:before{content:"";position:absolute;width:600px;height:600px;border:1px solid rgba(112,199,183,.14);border-radius:50%;right:-110px;top:-260px;box-shadow:0 0 0 65px rgba(112,199,183,.025),0 0 0 130px rgba(112,199,183,.02)}.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid rgba(216,183,124,.15);border-radius:50%;right:80px;bottom:-235px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);font-weight:700;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--teal)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(43px,6vw,70px)/1.08 Manrope,sans-serif;letter-spacing:-3px;margin:22px 0 20px;max-width:700px}h1 em{font-style:normal;color:var(--teal)}.hero-copy{font-size:17px;color:#c1ccd8;max-width:660px;line-height:1.8}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;font-size:13px;font-weight:700;border-radius:3px;transition:.2s}.btn-primary{background:var(--teal);color:#102033}.btn-primary:hover{background:#8bd8ca;transform:translateY(-2px)}.btn-ghost{border:1px solid #526174;color:#fff}.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}.hero-aside{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.hero-photo{width:100%;height:340px;object-fit:cover;object-position:center 24%;display:block;border-radius:5px;border:1px solid rgba(255,255,255,.2);box-shadow:0 22px 60px rgba(0,0,0,.25)}.hero-aside .big{font:800 37px Manrope;color:white;letter-spacing:-2px}.hero-aside p{font-size:11px;color:#aebdca;margin:0;max-width:190px}.hero-aside .divider{display:none}.hero-role{display:inline-block;margin-top:18px;padding:8px 12px;border:1px solid rgba(216,183,124,.55);color:#ead6b2;font-size:11px;letter-spacing:.7px;text-transform:uppercase;border-radius:3px}
+section{padding:88px 0}.section-kicker{color:#438f83;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}.section-title{font:800 clamp(29px,4vw,42px)/1.2 Manrope;letter-spacing:-1.5px;margin-bottom:14px}.section-intro{color:var(--muted);max-width:650px;margin-bottom:42px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about-copy{font-size:16px;color:#536174;line-height:1.9}.about-note{background:#fff;border:1px solid var(--line);padding:28px;box-shadow:var(--shadow);border-radius:5px}.about-note .label{font-size:10px;letter-spacing:1.8px;color:#438f83;text-transform:uppercase;font-weight:700}.about-note h3{font:700 21px Manrope;margin:10px 0}.about-note p{color:var(--muted);font-size:14px;margin:0}.markets{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.markets span,.chip{border:1px solid #dce5e7;background:#f8fbfa;color:#3b7069;padding:7px 11px;font-size:11px;border-radius:2px}
+.experience{background:#fff}.timeline{position:relative;margin-top:42px}.timeline:before{content:"";position:absolute;left:178px;top:8px;bottom:12px;width:1px;background:#dce4e9}.job{display:grid;grid-template-columns:150px 1fr;gap:58px;position:relative;padding:0 0 43px}.job:last-child{padding-bottom:0}.job:before{content:"";position:absolute;left:173px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--teal);border:3px solid white;box-shadow:0 0 0 1px #8acfc3}.job-date{font-size:12px;color:#758295;padding-top:1px}.job-content h3{font:700 20px Manrope;margin:0 0 4px}.job-company{font-size:13px;color:#438f83;font-weight:700;margin-bottom:13px}.job-content ul{margin:0;padding-left:18px;color:#5c6878;font-size:13px}.job-content li{padding:3px 0 3px 3px}.job-content li::marker{color:#70b9ad}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card{background:white;border:1px solid var(--line);padding:24px;border-radius:4px;transition:.2s}.skill-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.skill-icon{width:38px;height:38px;border-radius:4px;background:#eaf5f2;color:#3f8e81;display:grid;place-items:center;font:700 17px Manrope;margin-bottom:16px}.skill-card h3{font:700 16px Manrope;margin-bottom:12px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{background:#f7f9fa;border-color:#e5eaee;color:#59697b}
+.tools{background:var(--navy);color:white}.tools .section-kicker{color:var(--teal)}.tools .section-intro{color:#aebdca}.tool-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.tool-group{padding:22px 24px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.035);border-radius:4px}.tool-group h3{font:700 14px Manrope;margin-bottom:13px}.tool-group p{color:#bac6d2;font-size:13px;margin:0;line-height:2}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{padding:25px;background:white;border:1px solid var(--line);border-radius:4px}.info-card h3{font:700 17px Manrope;margin:0 0 8px}.info-card p{font-size:13px;color:var(--muted);margin:0}.info-card .meta{font-size:11px;color:#438f83;font-weight:700;letter-spacing:.7px;text-transform:uppercase;margin-bottom:10px}.language-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.language-list span{padding:8px 14px;background:#edf3f3;color:#365f5b;border-radius:3px;font-size:12px;font-weight:600}
+.contact{background:#edf2f2}.contact-panel{background:var(--navy);color:white;padding:54px;display:flex;justify-content:space-between;align-items:center;gap:35px;border-radius:5px;position:relative;overflow:hidden}.contact-panel:after{content:"";position:absolute;right:-75px;top:-170px;width:360px;height:360px;border:1px solid rgba(112,199,183,.18);border-radius:50%;box-shadow:0 0 0 45px rgba(112,199,183,.035)}.contact-panel>*{position:relative;z-index:1}.contact-panel h2{font:800 34px/1.2 Manrope;letter-spacing:-1px;margin:0 0 12px}.contact-panel p{color:#bdc8d4;margin:0}.contact-links{display:flex;flex-direction:column;gap:12px;min-width:235px;font-size:13px}.contact-links a{color:#d9eee9}.contact-links a:hover{color:var(--teal)}
+footer{background:#0c1623;color:#94a3b5;padding:24px 0;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-row strong{color:#fff}
+@media(max-width:800px){nav{gap:14px}nav a:not(.nav-cta){display:none}.hero{padding:76px 0}.hero-grid{grid-template-columns:1fr;gap:34px}.hero-visual{max-width:420px}.hero-photo{height:390px}.hero-aside{max-width:420px}.about-grid{grid-template-columns:1fr;gap:28px}.skills-grid{grid-template-columns:repeat(2,1fr)}.timeline:before{left:5px}.job{grid-template-columns:1fr;gap:8px;padding-left:30px}.job:before{left:0}.job-date{font-weight:700;color:#438f83}.contact-panel{padding:38px;display:block}.contact-links{margin-top:25px}}
+@media(max-width:520px){.wrap{width:min(100% - 34px,1120px)}header{height:66px}.brand{font-size:18px}.hero{padding:65px 0}.hero-copy{font-size:15px}h1{letter-spacing:-2px}.hero-aside{gap:12px}.hero-aside .big{font-size:32px}.hero-aside p{font-size:10px}.hero-photo{height:340px}section{padding:65px 0}.skills-grid,.tool-groups,.education-grid{grid-template-columns:1fr}.skill-card{padding:21px}.contact-panel{padding:29px 24px}.contact-panel h2{font-size:28px}}
+@media print{header{position:static}.hero{padding:50px 0}.btn{display:none}section{padding:40px 0}body{background:#fff}}
+
+/* Premium motion system */
+:root{--ease-out:cubic-bezier(.2,.75,.25,1)}
+body{overflow-x:hidden}
+::selection{background:rgba(112,199,183,.28);color:var(--navy)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+.scroll-progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));z-index:100;box-shadow:0 0 12px rgba(112,199,183,.35)}
+header{transition:height .3s var(--ease-out),box-shadow .3s,background .3s}
+header.scrolled{height:66px;box-shadow:0 10px 30px rgba(0,0,0,.16);background:rgba(13,24,38,.97)}
+nav a{position:relative;transition:color .25s}
+nav a:not(.nav-cta):after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--teal);transition:right .25s var(--ease-out)}
+nav a:not(.nav-cta):hover:after,nav a.active:after{right:0}
+.nav-cta{transition:background .25s,color .25s,border-color .25s,transform .25s}
+.nav-cta:hover{background:var(--teal);color:var(--navy);border-color:var(--teal);transform:translateY(-2px)}
+.hero{isolation:isolate}
+.hero:before{animation:orbit 24s linear infinite}
+.hero:after{animation:orbit 30s linear infinite reverse}
+.hero-grid>div:first-child{animation:heroText .9s var(--ease-out) both}
+.hero-visual{animation:heroVisual 1.05s .12s var(--ease-out) both}
+.hero-photo{transition:transform .8s var(--ease-out),box-shadow .8s var(--ease-out);will-change:transform}
+.hero-visual:hover .hero-photo{transform:translateY(-5px) scale(1.012);box-shadow:0 30px 75px rgba(0,0,0,.34)}
+.hero-role{animation:softPulse 4s ease-in-out infinite}
+.btn{transition:transform .25s var(--ease-out),box-shadow .25s,background .25s,border-color .25s}
+.btn-primary:hover,.btn-ghost:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s var(--ease-out),transform .75s var(--ease-out)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.skill-card,.tool-group,.info-card,.about-note{transition:transform .35s var(--ease-out),box-shadow .35s,border-color .35s}
+.skill-card:hover,.tool-group:hover,.info-card:hover,.about-note:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(17,29,45,.11);border-color:rgba(112,199,183,.55)}
+.skill-icon{transition:transform .35s var(--ease-out),background .35s}
+.skill-card:hover .skill-icon{transform:rotate(-7deg) scale(1.08);background:#dff2ed}
+.job{transition:transform .35s var(--ease-out)}
+.job:hover{transform:translateX(5px)}
+.job:before{transition:box-shadow .3s,transform .3s}
+.job:hover:before{transform:scale(1.25);box-shadow:0 0 0 5px rgba(112,199,183,.14)}
+.contact-links a{transition:color .2s,transform .2s}
+.contact-links a:hover{transform:translateX(5px)}
+@keyframes heroText{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes heroVisual{from{opacity:0;transform:translateY(28px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes softPulse{0%,100%{border-color:rgba(216,183,124,.45)}50%{border-color:rgba(216,183,124,.9)}}
+@media(max-width:800px){.job:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+
+/* International experience — accessible continent accordion */
+.international-card{padding:27px 26px}
+.international-card>p{line-height:1.75}
+.continent-list{display:grid;gap:9px;margin-top:20px}
+.continent-item{border:1px solid #e2e9eb;border-radius:5px;background:#fbfcfc;overflow:hidden;transition:border-color .25s,box-shadow .25s,transform .25s}
+.continent-item:hover,.continent-item.is-open{border-color:#a9d4cc;box-shadow:0 8px 22px rgba(24,65,61,.07)}
+.continent-toggle{width:100%;border:0;background:transparent;padding:12px 13px;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;color:var(--ink);font:inherit;cursor:pointer}
+.continent-toggle:focus-visible{outline:2px solid #438f83;outline-offset:-3px;border-radius:4px}
+.continent-main{display:flex;align-items:center;gap:12px;min-width:0}
+.continent-symbol{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:50%;background:#eaf5f2;color:#438f83;font-size:19px}
+.continent-main strong{display:block;font:700 13px Manrope,sans-serif}
+.continent-main small{display:block;margin-top:1px;color:#7b8794;font-size:10px;letter-spacing:.2px}
+.continent-action{display:flex;align-items:center;color:#438f83;flex-shrink:0}
+.toggle-hint{font-size:10px;font-weight:700;letter-spacing:.2px}
+.country-panel{padding:0 13px 13px 59px;animation:countryReveal .25s var(--ease-out) both}
+.country-tags{display:flex;flex-wrap:wrap;gap:6px}
+.country-tags span{display:inline-flex;padding:6px 9px;border:1px solid #dce8e5;background:#fff;color:#45645f;border-radius:3px;font-size:10px;font-weight:600;line-height:1.35}
+.international-footnote{margin-top:14px;color:#8a96a2;font-size:10px;letter-spacing:.25px}
+@keyframes countryReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){.international-card{padding:22px 18px}.continent-toggle{padding:11px 10px}.country-panel{padding-left:55px}.toggle-hint{font-size:9px}.continent-main strong{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.country-panel{animation:none}.continent-item{transition:none}}
+
+
+/* Refined international experience layout */
+.about-single{grid-template-columns:minmax(0,760px);max-width:820px}
+.international-section{background:#fff;border-top:1px solid #e8edf0;border-bottom:1px solid #e8edf0}
+.international-heading{display:grid;grid-template-columns:1.05fr .8fr;gap:70px;align-items:end;margin-bottom:34px}
+.international-heading .section-title{margin-bottom:0}
+.international-heading .section-title span{color:#438f83}
+.international-intro{max-width:440px;margin:0 0 4px;color:#697789;font-size:14px;line-height:1.85}
+.international-intro strong{color:#192638}
+.continent-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.continent-card{min-width:0;padding:23px 22px 20px;background:#fbfcfc;border:1px solid #e5eaee;border-radius:5px;transition:border-color .22s,box-shadow .22s,transform .22s}
+.continent-card:hover,.continent-card:focus-within{border-color:#b9d8d2;box-shadow:0 12px 30px rgba(17,29,45,.06);transform:translateY(-2px)}
+.continent-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:22px}
+.continent-index{font-size:9px;letter-spacing:1.5px;color:#8a96a2;font-weight:700}
+.continent-count{font-size:10px;color:#438f83;background:#edf6f3;padding:5px 8px;border-radius:3px;font-weight:700;white-space:nowrap}
+.continent-card h3{font:700 20px/1.25 Manrope,sans-serif;letter-spacing:-.5px;color:#192638;margin:0 0 7px}
+.continent-summary{min-height:38px;font-size:11px;color:#7a8795;margin:0 0 17px;line-height:1.6}
+.continent-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 12px;border:1px solid #cddfdc;border-radius:3px;background:#fff;color:#367c71;font:700 10px "DM Sans",sans-serif;letter-spacing:.15px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.continent-toggle:hover,.continent-toggle[aria-expanded="true"]{background:#eaf5f2;border-color:#9ccbc1;color:#28685e}
+.continent-toggle:focus-visible{outline:2px solid #438f83;outline-offset:3px}
+.country-panel{padding-top:15px;margin-top:15px;border-top:1px solid #e6ecec;animation:countryReveal .25s ease both}
+.country-tags{display:flex;flex-wrap:wrap;gap:6px}
+.country-tags span{display:inline-flex;padding:6px 9px;border:1px solid #e1e8e9;background:#fff;color:#526574;border-radius:3px;font-size:10px;font-weight:600;line-height:1.35}
+.international-footnote{margin-top:19px;color:#8995a1;font-size:10px;letter-spacing:.2px}
+@media(max-width:900px){.international-heading{grid-template-columns:1fr;gap:14px}.international-intro{max-width:680px}.continent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.continent-grid{grid-template-columns:1fr;gap:11px}.continent-card{padding:20px}.continent-card-top{margin-bottom:16px}.continent-summary{min-height:0}.about-single{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.continent-card,.continent-toggle{transition:none}.country-panel{animation:none}}
+
+</style>
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"></div>
+<header><div class="wrap nav"><a class="brand" href="#home">JINY<span>.C</span></a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Let's connect ↗</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">PROJECT COORDINATION · BUSINESS ANALYSIS</div><h1>Turning business goals into <em>successful delivery.</em></h1><p class="hero-copy">I’m Jiny C, an IT project management and business analysis professional with nearly five years of experience helping teams deliver software, web application and CMS projects across international markets.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact">Get in touch&nbsp; ↗</a><a class="btn btn-ghost" href="#experience">Explore my experience</a></div></div><div class="hero-visual"><img class="hero-photo" src="assets/jiny-profile.png" alt="Portrait of Jiny C"><aside class="hero-aside"><div><div class="big">05</div><p>Years of experience in project delivery</p></div><div><div class="big">06+</div><p>International markets supported</p></div></aside></div></div></section>
+<section id="about"><div class="wrap"><div class="section-kicker">A little about me</div><div class="about-grid about-single"><div><h2 class="section-title">Bridging people,<br>process & technology.</h2><p class="about-copy">I work at the intersection of business needs and technical execution. From gathering requirements and shaping project scope to coordinating teams, tracking delivery and supporting go-live activities, I focus on keeping projects organised, stakeholders aligned and outcomes clear.</p><p class="about-copy">My background also includes application support, SQL and CMS environments, giving me a practical understanding of the technical teams and solutions I help coordinate.</p></div></div></div></section>
+<section class="international-section" id="international"><div class="wrap"><div class="international-heading"><div><div class="section-kicker">International collaboration</div><h2 class="section-title">A global perspective.<br><span>Local understanding.</span></h2></div><p class="international-intro">I’ve collaborated with clients and stakeholders across <strong>27 countries</strong>, building an understanding of different business cultures, teams and time zones. Explore the regions below.</p></div>
+<div class="continent-grid" aria-label="Countries grouped by continent">
+  <article class="continent-card">
+    <div class="continent-card-top"><span class="continent-index">01 / REGION</span><span class="continent-count">08 countries</span></div>
+    <h3>Asia</h3><p class="continent-summary">South, Southeast, Central and East Asia</p>
+    <button class="continent-toggle" type="button" aria-expanded="false" aria-controls="countries-asia"><span class="toggle-hint">View countries</span></button>
+    <div class="country-panel" id="countries-asia" hidden><div class="country-tags"><span>India</span><span>Malaysia</span><span>Singapore</span><span>United Arab Emirates</span><span>Azerbaijan</span><span>Kazakhstan</span><span>Japan</span><span>Korea</span></div></div>
+  </article>
+  <article class="continent-card">
+    <div class="continent-card-top"><span class="continent-index">02 / REGION</span><span class="continent-count">12 countries</span></div>
+    <h3>Europe</h3><p class="continent-summary">Western, Northern and Southern Europe</p>
+    <button class="continent-toggle" type="button" aria-expanded="false" aria-controls="countries-europe"><span class="toggle-hint">View countries</span></button>
+    <div class="country-panel" id="countries-europe" hidden><div class="country-tags"><span>Ireland</span><span>Malta</span><span>Romania</span><span>Spain</span><span>Denmark</span><span>United Kingdom</span><span>Italy</span><span>Germany</span><span>Belgium</span><span>Finland</span><span>Portugal</span><span>Estonia</span></div></div>
+  </article>
+  <article class="continent-card">
+    <div class="continent-card-top"><span class="continent-index">03 / REGION</span><span class="continent-count">01 country</span></div>
+    <h3>Africa</h3><p class="continent-summary">Client collaboration in North Africa</p>
+    <button class="continent-toggle" type="button" aria-expanded="false" aria-controls="countries-africa"><span class="toggle-hint">View country</span></button>
+    <div class="country-panel" id="countries-africa" hidden><div class="country-tags"><span>Egypt</span></div></div>
+  </article>
+  <article class="continent-card">
+    <div class="continent-card-top"><span class="continent-index">04 / REGION</span><span class="continent-count">02 countries</span></div>
+    <h3>North America & Caribbean</h3><p class="continent-summary">United States and the Caribbean</p>
+    <button class="continent-toggle" type="button" aria-expanded="false" aria-controls="countries-north-america"><span class="toggle-hint">View countries</span></button>
+    <div class="country-panel" id="countries-north-america" hidden><div class="country-tags"><span>United States</span><span>Dominican Republic</span></div></div>
+  </article>
+  <article class="continent-card">
+    <div class="continent-card-top"><span class="continent-index">05 / REGION</span><span class="continent-count">03 countries</span></div>
+    <h3>South America</h3><p class="continent-summary">Client relationships across South America</p>
+    <button class="continent-toggle" type="button" aria-expanded="false" aria-controls="countries-south-america"><span class="toggle-hint">View countries</span></button>
+    <div class="country-panel" id="countries-south-america" hidden><div class="country-tags"><span>Colombia</span><span>Brazil</span><span>Chile</span></div></div>
+  </article>
+  <article class="continent-card">
+    <div class="continent-card-top"><span class="continent-index">06 / REGION</span><span class="continent-count">01 country</span></div>
+    <h3>Oceania</h3><p class="continent-summary">International collaboration in Australia</p>
+    <button class="continent-toggle" type="button" aria-expanded="false" aria-controls="countries-oceania"><span class="toggle-hint">View country</span></button>
+    <div class="country-panel" id="countries-oceania" hidden><div class="country-tags"><span>Australia</span></div></div>
+  </article>
+</div>
+</div></section>
+<section class="experience" id="experience"><div class="wrap"><div class="section-kicker">Career journey</div><h2 class="section-title">Experience built through delivery.</h2><p class="section-intro" style="margin-top:-4px;margin-bottom:22px"><strong>Career direction:</strong> Bringing hands-on coordination, requirements, stakeholder and delivery experience into a Project Manager role.</p><p class="section-intro">A progression across project coordination, business analysis and technical support — combining delivery discipline with a strong technical foundation.</p>
+<div class="timeline">
+<article class="job"><div class="job-date">Jun 2025 — Present</div><div class="job-content"><h3>Project Coordinator</h3><div class="job-company">Phases India Technologies · Kochi, Kerala</div><ul><li>Coordinate end-to-end delivery of .NET and Umbraco CMS products and projects for clients across Asian and European markets.</li><li>Support the full project lifecycle, from planning and execution through deployment, go-live and post-production maintenance.</li><li>Coordinate international stakeholder communication, product demonstrations, project updates and issue follow-up.</li><li>Use Jira and Podio to organise project plans, track tasks, manage backlogs and report delivery progress.</li><li>Coordinate cross-functional teams, go-live activities, production releases and smooth handovers.</li><li>Manage support tickets, client requests and enhancement activities; maintain manuals, requirements documents, status reports and release notes.</li></ul></div></article>
+<article class="job"><div class="job-date">Feb 2024 — May 2025</div><div class="job-content"><h3>Project Coordinator</h3><div class="job-company">StratAgile Private Limited · Kochi, Kerala</div><ul><li>Coordinated multiple projects for clients across the UAE, Malaysia and Singapore, supporting timely delivery and stakeholder satisfaction.</li><li>Led requirements gathering, feasibility assessments and project scoping to align solutions with client expectations and business objectives.</li><li>Facilitated Agile ceremonies and coordinated cross-functional teams to monitor progress, address blockers and maintain delivery momentum.</li><li>Tracked project timelines, budgets, resource allocation and risks across concurrent initiatives.</li><li>Managed client communication, project backlogs, task assignments, delivery tracking and project documentation.</li></ul></div></article>
+<article class="job"><div class="job-date">Jan 2023 — Jan 2024</div><div class="job-content"><h3>Business Analyst</h3><div class="job-company">TechNeurons Consulting Solutions Pvt. Limited · Kochi, Kerala</div><ul><li>Worked with US-based clients to gather, analyse and document business requirements in line with business objectives.</li><li>Translated business needs into functional specifications, user stories and process workflows for development teams.</li><li>Acted as a liaison between stakeholders and technical teams, supporting clear communication and expectation management.</li><li>Coordinated milestones and supported delivery within agreed timelines and budgets using CRM and PDM tools.</li></ul></div></article>
+<article class="job"><div class="job-date">Jan 2022 — Jan 2023</div><div class="job-content"><h3>Technical Support Engineer</h3><div class="job-company">TechNeurons Consulting Solutions Pvt. Limited · Kochi, Kerala</div><ul><li>Provided technical support for web applications and cloud projects serving US-based clients.</li><li>Managed application databases and supported data accuracy, reliability and availability.</li><li>Performed SQL-based troubleshooting and resolved initial-level application issues and bugs.</li><li>Collaborated with development teams to investigate complex issues, manage incidents and document resolutions.</li></ul></div></article>
+</div></div></section>
+<section id="expertise"><div class="wrap"><div class="section-kicker">What I bring</div><h2 class="section-title">Core expertise</h2><p class="section-intro">A practical mix of delivery management, analytical thinking, stakeholder communication and technical awareness.</p>
+<div class="skills-grid">
+<div class="skill-card"><div class="skill-icon">01</div><h3>Project Delivery</h3><div class="chips"><span class="chip">Project lifecycle</span><span class="chip">Planning & scheduling</span><span class="chip">Sprint coordination</span><span class="chip">Release & go-live</span></div></div>
+<div class="skill-card"><div class="skill-icon">02</div><h3>Business Analysis</h3><div class="chips"><span class="chip">Requirements gathering</span><span class="chip">Feasibility assessment</span><span class="chip">Functional specifications</span><span class="chip">User stories</span></div></div>
+<div class="skill-card"><div class="skill-icon">03</div><h3>People & Communication</h3><div class="chips"><span class="chip">Stakeholder management</span><span class="chip">Client communication</span><span class="chip">Cross-functional teams</span><span class="chip">Agile ceremonies</span></div></div>
+<div class="skill-card"><div class="skill-icon">04</div><h3>Project Governance</h3><div class="chips"><span class="chip">Budget tracking</span><span class="chip">Risk tracking</span><span class="chip">Resource coordination</span><span class="chip">Documentation</span></div></div>
+<div class="skill-card"><div class="skill-icon">05</div><h3>Support & Operations</h3><div class="chips"><span class="chip">Issue management</span><span class="chip">Application support</span><span class="chip">Production maintenance</span><span class="chip">Process improvement</span></div></div>
+<div class="skill-card"><div class="skill-icon">06</div><h3>Technical Foundation</h3><div class="chips"><span class="chip">SQL</span><span class="chip">.NET</span><span class="chip">Umbraco CMS</span><span class="chip">Web applications</span><span class="chip">Cloud projects</span></div></div>
+</div></div></section>
+<section class="tools" id="tools"><div class="wrap"><div class="section-kicker">Working toolkit</div><h2 class="section-title">Tools & technologies</h2><p class="section-intro">Platforms and tools used to coordinate work, collaborate with teams and support delivery.</p><div class="tool-groups">
+<div class="tool-group"><h3>Project management</h3><p>Jira&nbsp; · &nbsp;Podio&nbsp; · &nbsp;ClickUp</p></div>
+<div class="tool-group"><h3>Communication & collaboration</h3><p>Microsoft Teams&nbsp; · &nbsp;Slack&nbsp; · &nbsp;Freshdesk&nbsp; · &nbsp;Outlook&nbsp; · &nbsp;Gmail</p></div>
+<div class="tool-group"><h3>Business & productivity</h3><p>CRM&nbsp; · &nbsp;PDM&nbsp; · &nbsp;Microsoft Office Suite</p></div>
+<div class="tool-group"><h3>AI-assisted workflows</h3><p>Claude&nbsp; · &nbsp;ChatGPT&nbsp; · &nbsp;Cursor&nbsp; · &nbsp;GitHub Copilot</p></div>
+</div></div></section>
+<section id="education"><div class="wrap"><div class="section-kicker">Education & more</div><h2 class="section-title">The foundation</h2><div class="education-grid"><div class="info-card"><div class="meta">Education · Apr 2018</div><h3>Bachelor’s Degree in Computer Science</h3><p>SAN International College of Arts and Science<br>Coimbatore, Tamil Nadu</p></div><div class="info-card"><div class="meta">Languages</div><h3>Communication across cultures</h3><p>Languages used to connect with colleagues, clients and stakeholders.</p><div class="language-list"><span>English</span><span>Hindi</span><span>Malayalam</span><span>Tamil</span></div></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-panel"><div><div class="section-kicker">Start a conversation</div><h2>Let’s make good work happen.</h2><p>Interested in Project Manager opportunities where I can lead coordination, align stakeholders and help teams deliver with confidence.</p></div><div class="contact-links"><a href="mailto:jinyc0805@gmail.com">✉ &nbsp; jinyc0805@gmail.com</a><a href="tel:+917034293808">☎ &nbsp; +91 70342 93808</a><a href="https://www.linkedin.com/in/jiny-c" target="_blank" rel="noopener">↗ &nbsp; LinkedIn profile</a><span style="color:#aebdca">Kochi, Kerala, India</span></div></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> <strong>Jiny C</strong>. All rights reserved.</span><span>IT Project Coordination · Business Analysis</span></div></footer>
+<script>
+(() => {
+
+  // Expand/collapse the country list on each continent card.
+  document.querySelectorAll('.continent-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      const panel = document.getElementById(button.getAttribute('aria-controls'));
+      button.setAttribute('aria-expanded', String(!expanded));
+      if (panel) panel.hidden = expanded;
+      const hint = button.querySelector('.toggle-hint');
+      if (hint) {
+        const singleCountry = button.textContent.trim() === 'View country' ||
+          button.textContent.trim() === 'Hide country';
+        hint.textContent = expanded
+          ? (singleCountry ? 'View country' : 'View countries')
+          : (singleCountry ? 'Hide country' : 'Hide countries');
+      }
+    });
+  });
+
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  const header = document.querySelector('header');
+  const progress = document.querySelector('.scroll-progress');
+  const updateScrollUI = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const progressValue = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    if (progress) progress.style.width = `${progressValue}%`;
+    if (header) header.classList.toggle('scrolled', window.scrollY > 24);
+  };
+  updateScrollUI();
+  window.addEventListener('scroll', updateScrollUI, { passive: true });
+
+  // Reveal content as it enters the viewport; show everything if unsupported.
+  const revealTargets = document.querySelectorAll(
+    'section:not(.hero) .section-kicker, section:not(.hero) .section-title, .about-copy, .about-note, .job, .skill-card, .tool-group, .info-card, .contact-panel'
+  );
+  revealTargets.forEach((element, index) => {
+    element.classList.add('reveal');
+    if (element.matches('.skill-card,.tool-group,.info-card')) {
+      element.style.transitionDelay = `${(index % 3) * 75}ms`;
+    }
+  });
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealTargets.forEach(element => observer.observe(element));
+  } else {
+    revealTargets.forEach(element => element.classList.add('is-visible'));
+  }
+
+  // Highlight the current section in the navigation.
+  const navLinks = [...document.querySelectorAll('nav a[href^="#"]')];
+  const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    const navObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(link => {
+          const active = link.getAttribute('href') === `#${entry.target.id}`;
+          link.classList.toggle('active', active);
+          if (active) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(section => navObserver.observe(section));
+  }
+})();
+</script>
+</body></html>
